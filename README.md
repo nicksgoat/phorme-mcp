@@ -77,11 +77,6 @@ claude mcp add --transport http phorme https://phor.me/api/mcp
 | `ask_my_coach` | Use this when a Phorme coach wants to hear how their AI coach answers one question, to check it sounds like them. | read | OAuth |
 | `correct_my_coach` | Use this when a Phorme coach reads an answer their AI coach gave and says how they would say it instead. | write | OAuth |
 | `rate_my_coach` | Use this when a Phorme coach wants to score whether their AI coach sounds like them. | write | OAuth |
-| `coach_clients` | Use this when a Phorme coach (or their agent) asks about their 1:1 clients: who they are, when each is due a check-in, when the coach last reviewed them, when they last trained, sessions kept over 28 days, and flags such as missed sessions or pain reported. | read | OAuth |
-| `coach_client_brief` | Use this when a Phorme coach wants to review one of their 1:1 clients before a check-in or before writing their training. | read | OAuth |
-| `coach_client_workout` | Use this when a Phorme coach has written a workout for one of their 1:1 clients and wants it on the client's plan. | write | OAuth |
-| `coach_client_post` | Use this when a Phorme coach wants to send one of their 1:1 clients a check-in, a form note (optionally with a video link) or a message. | write | OAuth |
-| `coach_client_reviewed` | Use this after a Phorme coach has reviewed one of their 1:1 clients, to record today as the review and, if the coach set one, the date of the next check-in. | write | OAuth |
 | `get_gym_report` | Use this when a gym, studio or clinic owner asks about their own places on Phorme: what is listed, what is live, and how each place did, for example "how is my gym doing on Phorme?" or "did anyone book this week?". | read | OAuth |
 | `create_or_claim_place` | Use this when a gym, studio or clinic owner wants their place on Phorme, for example after an AI check, or says "list my gym". | write | OAuth |
 | `update_place` | Use this when an owner wants to change what their place's page says: name, address, hours, booking link, what kind of place it is, the line about it, its time zone, its phone, its price list or the email for requests. | write | OAuth |
@@ -104,6 +99,14 @@ claude mcp add --transport http phorme https://phor.me/api/mcp
 | `set_owner_email` | Use this when an owner who signed in by phone wants notices about their gym plan sent to an email. | write | OAuth |
 | `search_phorme_programs` | Use this when the user asks for an existing coach-built training program for their sport or goal, for example a structured volleyball program. | read | none |
 | `get_phorme_program` | Use this when the user picked one Phorme program and wants its details. | read | none |
+| `coach_clients` | Use this when a coach asks who their 1:1 clients are or who needs attention. | read | OAuth |
+| `coach_client_brief` | Use this before advising on, messaging or changing one client. | read | OAuth |
+| `coach_client_workout` | Use this to see one day of a client's training: each session as written and exactly what they logged (sets, reps, loads, how it felt). | read | OAuth |
+| `coach_client_post` | Use this when the coach has approved a message to a client. | write | OAuth |
+| `coach_client_change` | Use this when the coach wants a change to a client's plan (move a day, swap an exercise, shorten a session, ease a week). | write | OAuth |
+| `coach_client_program` | Use this when the coach has a written program for a client and has approved it. | write | OAuth |
+| `coach_invite_client` | Use this when the coach wants to add a 1:1 client. | write | OAuth |
+| `coach_remove_client` | Use this when the coach is ending 1:1 with a client and has confirmed it. | write | OAuth |
 <!-- tools:end -->
 
 Full input and output schemas are in [`tools.json`](tools.json).
