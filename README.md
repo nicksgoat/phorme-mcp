@@ -106,6 +106,13 @@ claude mcp add --transport http phorme https://phor.me/api/mcp
 | `coach_client_change` | Use this when the coach wants a change to a client's plan (move a day, swap an exercise, shorten a session, ease a week). | write | OAuth |
 | `coach_client_program` | Use this when the coach has a written program for a client and has approved it. | write | OAuth |
 | `coach_invite_client` | Use this when the coach wants to add a 1:1 client. | write | OAuth |
+| `coach_leads` | Use this when the coach asks who has left a phone number on their public phorme page. | read | OAuth |
+| `coach_accept_client` | Use this when the coach says yes to someone who asked from their page to become a 1:1 client. | write | OAuth |
+| `coach_decline_client` | Use this when the coach says no to someone who asked from their page to become a client. | write | OAuth |
+| `coach_my_page` | Use this when the coach asks what their public phorme page says or what they offer. | read | OAuth |
+| `coach_my_page_edit` | Use this when the coach wants to change what their public phorme page says and has approved the exact text. | write | OAuth |
+| `coach_offer_save` | Use this when the coach wants to add an offer to their public phorme page, or change one, and has approved it. | write | OAuth |
+| `coach_offer_remove` | Use this when the coach wants an offer taken off their public phorme page and has confirmed which one. | write | OAuth |
 | `coach_remove_client` | Use this when the coach is ending 1:1 with a client and has confirmed it. | write | OAuth |
 <!-- tools:end -->
 
