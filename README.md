@@ -99,12 +99,12 @@ claude mcp add --transport http phorme https://phor.me/api/mcp
 | `set_owner_email` | Use this when an owner who signed in by phone wants notices about their gym plan sent to an email. | write | OAuth |
 | `search_phorme_programs` | Use this when the user asks for an existing coach-built training program for their sport or goal, for example a structured volleyball program. | read | none |
 | `get_phorme_program` | Use this when the user picked one Phorme program and wants its details. | read | none |
-| `coach_clients` | Use this when a coach asks who their 1:1 clients are or who needs attention. | read | OAuth |
-| `coach_client_brief` | Use this before advising on, messaging or changing one client. | read | OAuth |
+| `coach_clients` | Read your roster. | read | OAuth |
+| `coach_client_brief` | A directory draft_ref reads only your private program draft and revision. | read | OAuth |
 | `coach_client_workout` | Use this to see one day of a client's training: each session as written and exactly what they logged (sets, reps, loads, how it felt). | read | OAuth |
 | `coach_client_post` | Use this when the coach has approved a message to a client. | write | OAuth |
 | `coach_client_change` | Use this when the coach wants a change to a client's plan (move a day, swap an exercise, shorten a session, ease a week). | write | OAuth |
-| `coach_client_program` | Use this when the coach has a written program for a client and has approved it. | write | OAuth |
+| `coach_client_program` | For a private draft with no delivery, pass the directory draft_ref as client. | write | OAuth |
 | `coach_invite_client` | Use this when the coach wants to add a 1:1 client. | write | OAuth |
 | `coach_leads` | Use this when the coach asks who has left a phone number on their public phorme page. | read | OAuth |
 | `coach_accept_client` | Use this when the coach says yes to someone who asked from their page to become a 1:1 client. | write | OAuth |
