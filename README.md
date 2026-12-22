@@ -113,6 +113,12 @@ claude mcp add --transport http phorme https://phor.me/api/mcp
 | `coach_my_page_edit` | Use this when the coach wants to change what their public phorme page says and has approved the exact text. | write | OAuth |
 | `coach_offer_save` | Use this when the coach wants to add an offer to their public phorme page, or change one, and has approved it. | write | OAuth |
 | `coach_offer_remove` | Use this when the coach wants an offer taken off their public phorme page and has confirmed which one. | write | OAuth |
+| `coach_method_interview` | Use this when the coach wants to put their training method into phorme. | write | OAuth |
+| `coach_method_rule` | Use this when the coach confirms or rejects a rule from their method interview, or takes back their last decision on it (undo). | write | OAuth |
+| `coach_review_queue` | Use this when the coach asks what is waiting for their review: day changes that would cut more of a workout than the coach allows without a look, and changes a member asked a person to check. | read | OAuth |
+| `coach_review_decide` | Use this when the coach approves or rejects one change from coach_review_queue and has confirmed which. | write | OAuth |
+| `coach_learning` | Use this when the coach asks what phorme learned from their members this week: the rules members undid or the coach turned down, grouped by rule and reason with counts, the drafts waiting in coach_review_queue, and what the coach published or dismissed. | read | OAuth |
+| `coach_rule_draft` | Use this when the coach publishes or dismisses one rule draft from coach_review_queue (drafts) and has confirmed which. | write | OAuth |
 | `coach_remove_client` | Use this when the coach is ending 1:1 with a client and has confirmed it. | write | OAuth |
 <!-- tools:end -->
 
