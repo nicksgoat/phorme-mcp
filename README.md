@@ -120,6 +120,9 @@ claude mcp add --transport http phorme https://phor.me/api/mcp
 | `coach_review_decide` | Use this when the coach approves or rejects one change from coach_review_queue and has confirmed which. | write | OAuth |
 | `coach_learning` | Use this when the coach asks what phorme learned from their members this week: the rules members undid or the coach turned down, grouped by rule and reason with counts, the drafts waiting in coach_review_queue, and what the coach published or dismissed. | read | OAuth |
 | `coach_rule_draft` | Use this when the coach publishes or dismisses one rule draft from coach_review_queue (drafts) and has confirmed which. | write | OAuth |
+| `coach_clips` | Use this when the coach asks which clips are waiting for them. | read | OAuth |
+| `coach_clip_send` | Use this when the coach has watched the clip and approved the answer from coach_clips. | write | OAuth |
+| `coach_read_send` | Use this for someone who bought a Read: clips marked answer_as one Read in coach_clips. | write | OAuth |
 | `coach_remove_client` | Use this when the coach is ending 1:1 with a client and has confirmed it. | write | OAuth |
 <!-- tools:end -->
 
